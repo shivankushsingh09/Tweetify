@@ -1,0 +1,3 @@
+Easily generate a direct Twitter (now X) link to share a tweet from any message with this simple web tool. Tweetify lets you create a tweet intent link (https://twitter.com/intent/tweet?text=...) for sharing on X/Twitter instantly.
+
+https://tweetify-v1.netlify.app/
